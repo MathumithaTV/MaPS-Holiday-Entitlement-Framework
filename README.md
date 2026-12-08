@@ -14,34 +14,32 @@ This Framwwork is built using Typescript, Playwright and cucumber with page obje
 * Node.JS
 
 # Framework Structure 
-src/
-├── test/
-│   ├── data
-│   ├── features/
-│   │   ├── irregularHolidayEntitlement.feature
-│   │   └── login.feature
-│   │   └── regularHolidayEntitlement.feature
-│   ├── pages/
-│   │   ├── base.ts
-│   │   ├── homePage.ts
-│   │   └── loginPage.ts
-│   │   ├── irregularHoldayEntitlementPage.ts
-│   │   └── regularHolidayEntitlemetPage.ts
-│   ├── step-defenitions/
-│   │   ├── irregularHolidayEntitlement.steps.ts
-│   │   ├── login.steps.ts
-│   │   └── regularHolidayEntitlement.steps.ts
-│   
-│
-└── hooks.ts       
-├── .env
-├── CustomWorlds.ts
-├── .gitignore
-├── cucumber.json
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-└── README.md
+src/-->test/
+**data**
+**features**
+irregularHolidayEntitlement.feature
+login.feature
+regularHolidayEntitlement.feature
+**pages**
+ base.ts
+ homePage.ts
+loginPage.ts
+irregularHoldayEntitlementPage.ts
+regularHolidayEntitlemetPage.ts
+**step-defenitions**
+irregularHolidayEntitlement.steps.ts
+login.steps.ts
+regularHolidayEntitlement.steps.ts
+
+ **test setup**
+hooks.ts       
+.env
+CustomWorlds.ts
+.gitignore
+cucumber.json
+package.json
+package-lock.json
+README.md
 
 
 * `features/` contains Gherkin-based test scenarios
